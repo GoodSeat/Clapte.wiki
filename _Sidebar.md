@@ -1,5 +1,6 @@
 ## 目次
 
+* [Home](https://github.com/GoodSeat/Clapte/wiki)
 * [使用条件](https://github.com/GoodSeat/Clapte/wiki/01_使用条件)
 * [インストールとアンインストール](https://github.com/GoodSeat/Clapte/wiki/02_インストールとアンインストール)
 
@@ -11,10 +12,10 @@
     * [タスクトレイアイコンメニュー](https://github.com/GoodSeat/Clapte/wiki/01_タスクトレイアイコンメニュー)
     * [設定画面](https://github.com/GoodSeat/Clapte/wiki/02-00_設定画面)
         * [一般設定](https://github.com/GoodSeat/Clapte/wiki/02-01_一般設定)
-        * [計算の詳細](https://github.com/GoodSeat/Clapte/wiki/02-02_計算の詳細)
-        * [計算機](https://github.com/GoodSeat/Clapte/wiki/02-03_計算機)
-        * [監視対象外](https://github.com/GoodSeat/Clapte/wiki/02-04_監視対象外)
-        * [区切り数値集計](https://github.com/GoodSeat/Clapte/wiki/02-05_区切り数値集計)
+            * [計算の詳細](https://github.com/GoodSeat/Clapte/wiki/02-02_計算の詳細)
+            * [計算機](https://github.com/GoodSeat/Clapte/wiki/02-03_計算機)
+            * [監視対象外](https://github.com/GoodSeat/Clapte/wiki/02-04_監視対象外)
+            * [区切り数値集計](https://github.com/GoodSeat/Clapte/wiki/02-05_区切り数値集計)
         * [定数](https://github.com/GoodSeat/Clapte/wiki/02-06_定数)
         * [関数](https://github.com/GoodSeat/Clapte/wiki/02-07_関数)
         * [単位換算表](https://github.com/GoodSeat/Clapte/wiki/02-08_単位換算表)
